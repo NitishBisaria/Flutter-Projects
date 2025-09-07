@@ -1,0 +1,28 @@
+﻿# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+pubspec.lock
+build/
+.idea/
+.vscode/
+
+# Android
+**/local.properties
+**/app/*.keystore
+.android/
+
+# iOS
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+
+# Firebase config (do NOT commit)
+google-services.json
+GoogleService-Info.plist
+
+# Misc
+*.log
+*.lock
